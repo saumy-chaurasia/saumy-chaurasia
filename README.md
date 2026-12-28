@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="./hero-mosaic.svg" target="_blank" rel="noopener noreferrer">
+    <img src="./hero-mosaic.svg" alt="Saumy Chaurasia — Interactive Mosaic Hero" width="100%" />
+  </a>
+</p>
+
 <!-- Header Banner -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=SAUMY%20CHAURASIA%20👋&fontSize=40" alt="Header Banner" />
