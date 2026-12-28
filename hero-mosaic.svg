@@ -50,7 +50,9 @@
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     }
 
-    /* Background stars: static by default, smooth drift & glow on hover */
+  
+    /* Background stars: static by default, smooth drift and glow on hover */
+    
     .s {
       transform-box: fill-box;
       transform-origin: center;
@@ -135,7 +137,7 @@
     }
   </style>
 
-  <!-- Base Dark Canvas & Subtle Depth Glow -->
+  <!-- Base Dark Canvas and Subtle Depth Glow -->
   <rect class="bg" x="0" y="0" width="1200" height="500"/>
   <rect x="0" y="0" width="1200" height="500" fill="url(#portrait-glow)"/>
 
