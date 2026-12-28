@@ -5,54 +5,50 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3B82F6,100:0D1117&height=2" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:1D4ED8,50:38BDF8,75:1D4ED8,100:0D1117&height=2" width="100%" alt="" />
+</p>
+
+<!-- Trendy Font Lockup: Syne Bold + JetBrains Mono -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Syne&weight=700&size=30&duration=3000&pause=1200&color=F8FAFC&center=true&vCenter=true&width=820&height=46&lines=Building+Software+That+Ships.;Offline-First+Web+%26+Applied+AI.;Full-Stack+%E2%80%A2+Vision+%E2%80%A2+Systems." alt="Saumy Chaurasia Headline" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=500&size=24&duration=3400&pause=1600&color=F4F4F5&center=true&vCenter=true&width=780&lines=Building+software+that+stays+fast%2C+legible%2C+and+useful.;From+offline-first+retail+tools+to+applied+AI+pipelines.;Full-Stack+Engineering+%E2%80%A2+Computer+Vision+%E2%80%A2+DSA" alt="Saumy Chaurasia" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=1500&color=38BDF8&center=true&vCenter=true&width=760&height=28&lines=%2F%2F+B.Tech+CSE+%40+SRMCEM+(2025%E2%80%932029)+%E2%80%A2+Lucknow%2C+IN;%2F%2F+SIH+2026+Builder+%E2%80%A2+5%C3%97+Google+Cloud+%E2%80%A2+DSA+Solver;%2F%2F+Open+to+SWE+Internships+%26+Hackathon+Collaborations" alt="Saumy Chaurasia Status" />
 </p>
 
+<!-- Minimal Action Bar (GitHub, LinkedIn, Email Only) -->
 <p align="center">
-  <sub>B.TECH CSE &nbsp;·&nbsp; SRMCEM LUCKNOW &nbsp;·&nbsp; 2025 – 2029 &nbsp;·&nbsp; OPEN TO INTERNSHIPS &amp; COLLABORATIONS</sub>
-</p>
-
-<p align="center">
-  <a href="https://ais-pre-p3rnlkaoflt2gydfnhvvbx-9088542849.asia-east1.run.app" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/static/v1?label=PORTFOLIO&message=LIVE+SITE&color=2563EB&labelColor=0D1117&style=for-the-badge" alt="Live Portfolio" />
+  <a href="https://github.com/saumy-chaurasia" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/static/v1?label=GITHUB&message=FOLLOW&color=1F2937&labelColor=0D1117&style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/saumy-chaurasia/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/static/v1?label=LINKEDIN&message=CONNECT&color=0A66C2&labelColor=0D1117&style=for-the-badge" alt="LinkedIn" />
+    <img src="https://img.shields.io/static/v1?label=LINKEDIN&message=CONNECT&color=0A66C2&labelColor=0D1117&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:chaurasiasaumy1616@gmail.com">
-    <img src="https://img.shields.io/static/v1?label=EMAIL&message=CONTACT&color=334155&labelColor=0D1117&style=for-the-badge" alt="Email" />
-  </a>
-  <a href="https://www.instagram.com/saumy_zone/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/static/v1?label=IG&message=%40SAUMY__ZONE&color=E4405F&labelColor=0D1117&style=for-the-badge" alt="Instagram" />
-  </a>
-  <a href="https://www.youtube.com/@saumy_zone" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/static/v1?label=YT&message=%40SAUMY__ZONE&color=DC2626&labelColor=0D1117&style=for-the-badge" alt="YouTube" />
+    <img src="https://img.shields.io/static/v1?label=EMAIL&message=CONTACT&color=2563EB&labelColor=0D1117&style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
 <br/>
 
-<!-- ── SNAPSHOT BENTO ── -->
+<!-- ── EDITORIAL METRICS BENTO ── -->
 <table width="100%">
   <tr>
     <td width="25%" align="center">
-      <h3>B.Tech CSE</h3>
-      <sub>SRMCEM · 2025 – 2029<br/>Core DSA &amp; Web Systems</sub>
+      <h3><b>B.Tech CSE</b></h3>
+      <sub>SRMCEM · 2025 – 2029<br/>Core DSA &amp; Systems</sub>
     </td>
     <td width="25%" align="center">
-      <h3>SIH 2026</h3>
+      <h3><b>SIH 2026</b></h3>
       <sub>Smart India Hackathon<br/>Team Build · K4kissan</sub>
     </td>
     <td width="25%" align="center">
-      <h3>5× GCP Badges</h3>
+      <h3><b>5× GCP</b></h3>
       <sub>Cloud Vision · IAM<br/>Compute · Gemini Apps</sub>
     </td>
     <td width="25%" align="center">
-      <h3>4 Campus Roles</h3>
+      <h3><b>4 Roles</b></h3>
       <sub>GFG · Nexus · eDC IITD<br/>Dracula Club Director</sub>
     </td>
   </tr>
@@ -60,15 +56,16 @@
 
 <p align="center">
   <br/>
-  I engineer full-stack web applications, offline-first browser tools, and OCR + LLM pipelines designed to stay reliable beyond the demo.<br/>
-  Outside code, I lead social media &amp; video production at <b>GeeksforGeeks SRMCEM</b>, tutor students, direct stage productions, and create visual art.
+  <sub>ENGINEERING MINDSET</sub><br/>
+  <b>Fast, legible, and useful beyond the demo.</b> I build full-stack web apps, offline-first browser tools, and OCR + LLM pipelines—<br/>
+  focused on real-world constraints like low bandwidth, clean data flow, and sharp UX.
 </p>
 
 <br/>
 
-<!-- ── SELECTED BUILDS ── -->
+<!-- ── FEATURED ENGINEERING (BALANCED 2×2 GRID) ── -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=42&text=SELECTED%20BUILDS&fontSize=14&fontColor=60A5FA&fontAlignY=55" alt="Selected Builds" />
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=44&text=FEATURED%20ENGINEERING&fontSize=15&fontColor=38BDF8&fontAlignY=58" alt="Featured Engineering" />
 </p>
 
 <table width="100%">
@@ -80,16 +77,16 @@
       <h3>K4kissan</h3>
       <p>Direct farmer &amp; FPO-to-bulk-buyer B2B marketplace removing intermediaries through fair price discovery, transport matching, and AI-guided assistance.</p>
       <p><sub><code>JavaScript</code> &nbsp;<code>Full-Stack</code> &nbsp;<code>Logistics Matching</code> &nbsp;<code>AI Guidance</code></sub></p>
-      <p><a href="https://github.com/saumy-chaurasia/K4kissan"><b>View Source ↗</b></a></p>
+      <p><a href="https://github.com/saumy-chaurasia/K4kissan"><b>Explore Repository ↗</b></a></p>
     </td>
     <td width="50%" valign="top">
       <p>
-        <img src="https://img.shields.io/static/v1?label=APPLIED+AI&message=HEALTHCARE&color=3B82F6&labelColor=0D1117&style=flat-square" alt="Applied AI" />
+        <img src="https://img.shields.io/static/v1?label=APPLIED+AI&message=HEALTHCARE&color=38BDF8&labelColor=0D1117&style=flat-square" alt="Applied AI" />
       </p>
       <h3>MediLens AI</h3>
       <p>Handwritten prescription scanner combining OpenCV preprocessing and Tesseract OCR with Gemini &amp; Grok to produce plain-language explanations and 24-hour medication schedules.</p>
       <p><sub><code>Python</code> &nbsp;<code>Flask</code> &nbsp;<code>MySQL</code> &nbsp;<code>OpenCV</code> &nbsp;<code>Tesseract OCR</code></sub></p>
-      <p><a href="https://github.com/saumy-chaurasia/MedScan-Ai"><b>View Source ↗</b></a></p>
+      <p><a href="https://github.com/saumy-chaurasia/MedScan-Ai"><b>Explore Repository ↗</b></a></p>
     </td>
   </tr>
   <tr>
@@ -100,7 +97,7 @@
       <h3>Dukan-Dost</h3>
       <p>Zero-connectivity inventory &amp; daily sales web app built for Indian shopkeepers with instant Hindi / English switching, multi-unit tracking, WhatsApp reorder, and optional Firebase sync.</p>
       <p><sub><code>TypeScript</code> &nbsp;<code>IndexedDB</code> &nbsp;<code>Bilingual EN/HI</code> &nbsp;<code>Firebase</code></sub></p>
-      <p><a href="https://github.com/saumy-chaurasia/Dukan-Dost"><b>View Source ↗</b></a></p>
+      <p><a href="https://github.com/saumy-chaurasia/Dukan-Dost"><b>Explore Repository ↗</b></a></p>
     </td>
     <td width="50%" valign="top">
       <p>
@@ -109,52 +106,42 @@
       <h3>Fake Job &amp; Salary Predictor</h3>
       <p>Machine learning workflow that detects fraudulent job postings and estimates expected salary ranges directly from candidate skill vectors and experience.</p>
       <p><sub><code>Python</code> &nbsp;<code>Machine Learning</code> &nbsp;<code>NLP</code> &nbsp;<code>Predictive Modeling</code></sub></p>
-      <p><a href="https://github.com/saumy-chaurasia/Fake-Job-Detection-Project"><b>View Source ↗</b></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <p>
-        <img src="https://img.shields.io/static/v1?label=SHOWCASE&message=INTERACTIVE+WEB&color=64748B&labelColor=0D1117&style=flat-square" alt="Interactive Web" />
-      </p>
-      <h3>Interactive AI Portfolio</h3>
-      <p>Built from scratch with a custom HTML5 Canvas pixel-mosaic portrait engine, keyframe-optimized scroll-scrub video walkthroughs, 3D project tunnel, and the grounded <b>Saumy.Ai</b> assistant.</p>
-      <p><sub><code>React</code> &nbsp;<code>TypeScript</code> &nbsp;<code>Tailwind CSS</code> &nbsp;<code>Express.js</code> &nbsp;<code>Canvas 2D</code></sub></p>
-      <p>
-        <a href="https://ais-pre-p3rnlkaoflt2gydfnhvvbx-9088542849.asia-east1.run.app" target="_blank" rel="noopener noreferrer"><b>Live Website ↗</b></a>
-        &nbsp;&nbsp;&nbsp;
-        <a href="https://github.com/saumy-chaurasia/Portfolio"><b>View Source ↗</b></a>
-      </p>
+      <p><a href="https://github.com/saumy-chaurasia/Fake-Job-Detection-Project"><b>Explore Repository ↗</b></a></p>
     </td>
   </tr>
 </table>
 
 <br/>
 
-<!-- ── LIVE MERMAID ARCHITECTURE ── -->
+<!-- ── SYSTEM ARCHITECTURE (STYLED MERMAID) ── -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=42&text=SYSTEM%20ARCHITECTURE&fontSize=14&fontColor=60A5FA&fontAlignY=55" alt="System Architecture" />
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=44&text=SYSTEM%20ARCHITECTURE&fontSize=15&fontColor=38BDF8&fontAlignY=58" alt="System Architecture" />
 </p>
 
 ```mermaid
 flowchart LR
+  classDef dark fill:#111827,stroke:#334155,color:#F8FAFC,stroke-width:1.5px;
+  classDef ai fill:#0F172A,stroke:#38BDF8,color:#E0F2FE,stroke-width:1.5px;
+  classDef off fill:#111827,stroke:#F59E0B,color:#FEF3C7,stroke-width:1.5px;
+  classDef out fill:#052E16,stroke:#10B981,color:#D1FAE5,stroke-width:1.5px;
+
   subgraph M["MediLens AI — OCR + LLM Pipeline"]
     direction LR
-    A1["Rx Image"] --> A2["OpenCV Clean"] --> A3["Tesseract OCR"] --> A4["Gemini / Grok"] --> A5["MySQL + 24h Plan"]
+    A1["Rx Image"]:::dark --> A2["OpenCV Clean"]:::ai --> A3["Tesseract OCR"]:::ai --> A4["Gemini / Grok"]:::ai --> A5["MySQL + 24h Plan"]:::out
   end
 
   subgraph D["Dukan-Dost — Offline-First Engine"]
     direction LR
-    B1["EN / HI UI"] --> B2["IndexedDB Store"] --> B3["Sales & Stock"] --> B4["WhatsApp Reorder"]
-    B2 -. "optional" .-> B5["Firebase Sync"]
+    B1["EN / HI UI"]:::dark --> B2["IndexedDB Store"]:::off --> B3["Sales & Stock"]:::off --> B4["WhatsApp Reorder"]:::out
+    B2 -. "optional" .-> B5["Firebase Sync"]:::dark
   end
 ```
 
 <br/>
 
-<!-- ── TECHNICAL STACK ── -->
+<!-- ── TECH ECOSYSTEM ── -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=42&text=TECHNICAL%20STACK&fontSize=14&fontColor=60A5FA&fontAlignY=55" alt="Technical Stack" />
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=44&text=TECH%20ECOSYSTEM&fontSize=15&fontColor=38BDF8&fontAlignY=58" alt="Tech Ecosystem" />
 </p>
 
 <p align="center">
@@ -175,9 +162,9 @@ flowchart LR
 
 <br/>
 
-<!-- ── RECOGNITION & LEADERSHIP ── -->
+<!-- ── CREDENTIALS & LEADERSHIP ── -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=42&text=CREDENTIALS%20%26%20LEADERSHIP&fontSize=14&fontColor=60A5FA&fontAlignY=55" alt="Credentials and Leadership" />
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=44&text=CREDENTIALS%20%26%20LEADERSHIP&fontSize=15&fontColor=38BDF8&fontAlignY=58" alt="Credentials and Leadership" />
 </p>
 
 <table width="100%">
@@ -224,8 +211,8 @@ flowchart LR
         <sub>Stage direction &amp; creative team production</sub>
       </p>
       <p>
-        <b>Tutor · Video Editor · Visual Artist</b><br/>
-        <sub>Part-time teaching, tech reels &amp; original artwork</sub>
+        <b>Tutor &amp; Video Editor</b><br/>
+        <sub>Part-time teaching alongside CSE studies &amp; technical video edits</sub>
       </p>
     </td>
   </tr>
@@ -235,7 +222,7 @@ flowchart LR
 
 <!-- ── GITHUB TELEMETRY ── -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=42&text=GITHUB%20TELEMETRY&fontSize=14&fontColor=60A5FA&fontAlignY=55" alt="GitHub Telemetry" />
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=44&text=GITHUB%20TELEMETRY&fontSize=15&fontColor=38BDF8&fontAlignY=58" alt="GitHub Telemetry" />
 </p>
 
 <p align="center">
