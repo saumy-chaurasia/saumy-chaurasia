@@ -8,27 +8,24 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:1D4ED8,50:38BDF8,75:1D4ED8,100:0D1117&height=2" width="100%" alt="" />
 </p>
 
-<!-- Display Font Lockup: Syne Bold + JetBrains Mono -->
+<!-- Display Font Pairing: Syne Bold + JetBrains Mono -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Syne&weight=700&size=32&duration=2800&pause=1300&color=F8FAFC&center=true&vCenter=true&width=820&height=52&lines=Code.+Architect.+Ship.;Offline-First+Web+%26+Applied+AI.;Full-Stack+Engineering+%E2%80%A2+DSA." alt="Saumy Chaurasia" />
+  <img src="https://readme-typing-svg.demolab.com?font=Syne&weight=700&size=34&duration=2800&pause=1300&color=F8FAFC&center=true&vCenter=true&width=820&height=54&lines=Code.+Architect.+Ship.;Offline-First+Web+%26+Applied+AI.;Full-Stack+Engineering+%E2%80%A2+DSA." alt="Saumy Chaurasia" />
 </p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=3200&pause=1400&color=38BDF8&center=true&vCenter=true&width=760&height=26&lines=B.Tech+CSE+%40+SRMCEM+(2025%E2%80%932029)+%E2%80%A2+Lucknow%2C+India;React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+Python+%E2%80%A2+Flask+%E2%80%A2+OpenCV;Open+to+SWE+Internships+%26+High-Impact+Collaborations" alt="Stack and Focus" />
 </p>
 
-<!-- Minimal HUD Action Bar -->
+<!-- Minimal Action Bar -->
 <p align="center">
   <a href="https://github.com/saumy-chaurasia" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/static/v1?label=GITHUB&message=FOLLOW&color=1F2937&labelColor=0D1117&style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/saumy-chaurasia/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/static/v1?label=LINKEDIN&message=CONNECT&color=0A66C2&labelColor=0D1117&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:chaurasiasaumy1616@gmail.com">
-    <img src="https://img.shields.io/static/v1?label=EMAIL&message=CONTACT&color=2563EB&labelColor=0D1117&style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=saumy-chaurasia&label=VIEWS&color=38BDF8&labelColor=0D1117&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <br/>
@@ -61,7 +58,7 @@
 
 <br/>
 
-<!-- ── SELECTED WORK (BALANCED 2×2 GRID) ── -->
+<!-- ── SELECTED WORK (BALANCED 2×2 GRID WITH LIVE STARS) ── -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=transparent&height=46&text=%E2%80%94%E2%80%94%20%20SELECTED%20WORK%20%20%E2%80%94%E2%80%94&fontSize=13&fontColor=38BDF8&fontAlignY=55" alt="Selected Work" />
 </p>
@@ -71,6 +68,7 @@
     <td width="50%" valign="top">
       <p>
         <img src="https://img.shields.io/static/v1?label=FULL-STACK&message=AGRI+B2B&color=10B981&labelColor=0D1117&style=flat-square" alt="Full-Stack Agri B2B" />
+        <img src="https://img.shields.io/github/stars/saumy-chaurasia/K4kissan?style=flat-square&label=%E2%98%85&color=10B981&labelColor=0D1117" alt="K4kissan Stars" />
       </p>
       <h3><b>K4kissan</b></h3>
       <p>Direct farmer &amp; FPO-to-bulk-buyer marketplace eliminating intermediaries through transparent price discovery, transport matching, and AI-guided assistance.</p>
@@ -80,6 +78,7 @@
     <td width="50%" valign="top">
       <p>
         <img src="https://img.shields.io/static/v1?label=APPLIED+AI&message=HEALTHCARE&color=38BDF8&labelColor=0D1117&style=flat-square" alt="Applied AI Healthcare" />
+        <img src="https://img.shields.io/github/stars/saumy-chaurasia/MedScan-Ai?style=flat-square&label=%E2%98%85&color=38BDF8&labelColor=0D1117" alt="MediLens AI Stars" />
       </p>
       <h3><b>MediLens AI</b></h3>
       <p>Handwritten prescription scanner combining OpenCV preprocessing and Tesseract OCR with Gemini &amp; Grok to output plain-language summaries and 24-hour medication schedules.</p>
@@ -91,6 +90,7 @@
     <td width="50%" valign="top">
       <p>
         <img src="https://img.shields.io/static/v1?label=OFFLINE-FIRST&message=RETAIL&color=F59E0B&labelColor=0D1117&style=flat-square" alt="Offline-First Retail" />
+        <img src="https://img.shields.io/github/stars/saumy-chaurasia/Dukan-Dost?style=flat-square&label=%E2%98%85&color=F59E0B&labelColor=0D1117" alt="Dukan-Dost Stars" />
       </p>
       <h3><b>Dukan-Dost</b></h3>
       <p>Zero-connectivity inventory &amp; daily sales web app for Indian shopkeepers featuring 1-tap Hindi / English switching, multi-unit tracking, WhatsApp reorder, and optional Firebase sync.</p>
@@ -100,6 +100,7 @@
     <td width="50%" valign="top">
       <p>
         <img src="https://img.shields.io/static/v1?label=ML+%2F+NLP&message=CLASSIFICATION&color=8B5CF6&labelColor=0D1117&style=flat-square" alt="ML / NLP Classification" />
+        <img src="https://img.shields.io/github/stars/saumy-chaurasia/Fake-Job-Detection-Project?style=flat-square&label=%E2%98%85&color=8B5CF6&labelColor=0D1117" alt="Fake Job Detection Stars" />
       </p>
       <h3><b>Fake Job &amp; Salary Predictor</b></h3>
       <p>Machine learning pipeline that detects fraudulent job postings and estimates expected compensation ranges directly from candidate skill vectors and experience.</p>
@@ -111,7 +112,7 @@
 
 <br/>
 
-<!-- ── SYSTEM ARCHITECTURE (STYLED MERMAID WITH DB CYLINDERS) ── -->
+<!-- ── SYSTEM ARCHITECTURE (3-PIPELINE MERMAID BLUEPRINT) ── -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=transparent&height=46&text=%E2%80%94%E2%80%94%20%20SYSTEM%20ARCHITECTURE%20%20%E2%80%94%E2%80%94&fontSize=13&fontColor=38BDF8&fontAlignY=55" alt="System Architecture" />
 </p>
@@ -123,6 +124,11 @@ flowchart LR
   classDef local fill:#1C160C,stroke:#F59E0B,color:#FEF3C7,stroke-width:1.5px;
   classDef db fill:#052E16,stroke:#10B981,color:#D1FAE5,stroke-width:1.5px;
   classDef cloud fill:#1E1B4B,stroke:#818CF8,color:#E0E7FF,stroke-width:1.5px;
+
+  subgraph K["K4kissan · Direct Agri B2B Flow"]
+    direction LR
+    C1(["Farmers / FPOs"]):::client --> C2["Price Discovery"]:::db --> C3["Logistics Match"]:::db --> C4(["Bulk Buyers"]):::client
+  end
 
   subgraph M["MediLens AI · OCR + LLM Pipeline"]
     direction LR
@@ -177,7 +183,8 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=saumy-chaurasia&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=saumy-chaurasia&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" width="54%" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=saumy-chaurasia&theme=github_dark&utcOffset=5.5" width="44%" alt="Productive Time (IST)" />
 </p>
 
 <p align="center">
